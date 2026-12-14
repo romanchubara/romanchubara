@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Roman 👋
 
-<!--
-**romanchubara/romanchubara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**GoHighLevel Automation Specialist** from Ukraine. I help agencies and local businesses turn leads into booked appointments with automation.
 
-Here are some ideas to get you started:
+### 🔧 What I build
+- CRM setup & sales pipelines in GoHighLevel
+- AI chatbots for website, Facebook & Instagram
+- Email & SMS nurture sequences
+- Funnels & landing pages connected to calendars
+- Lead scoring & multi-location workflows
+- Zapier, Make & webhook integrations
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Projects
+- [GoHighLevel Portfolio](https://github.com/romanchubara/ghl-portfolio) — CRM, workflows, AI chatbots, email automation
+- [Luxury Beauty Salon Website](https://github.com/romanchubara/luxury-beauty-salon) — premium website for a beauty salon
+
+### 🛠 Tools
+GoHighLevel · Zapier · Make · Webhooks · HTML/CSS
+
+### 📫 Contact
+- LinkedIn: [linkedin.com/in/romanchubara](https://www.linkedin.com/in/romanchubara)
